@@ -43,7 +43,7 @@ Previously led **MotosGT** for Walmart Guatemala (**4 apps, 78 endpoints on GCP*
 
 ---
 
-### `[03]` Open Source Contributions · `07 Merged · 03 Open`
+### `[03]` Open Source Contributions · `07 Merged · 01 Approved · 01 Open`
 
 | Project | ★ | PR | Stack | Contribution |
 | --- | --- | --- | --- | --- |
@@ -54,8 +54,7 @@ Previously led **MotosGT** for Walmart Guatemala (**4 apps, 78 endpoints on GCP*
 | **subtle** | 171 | [#2](https://github.com/0xpratzyy/subtle/pull/2) `Merged` | `Python · Windows` | Fixed Windows UTF-8 file I/O, shell-safe `npm` execution, and Git Bash compositing |
 | **subtle** | 171 | [#1](https://github.com/0xpratzyy/subtle/pull/1) `Merged` | `Python` | Full Spanish support for numbers, highlights, page breaks, and filler detection |
 | **pingou** | 6 | [#65](https://github.com/somospye/pingou/pull/65) `Merged` | `TypeScript` | Hardened censor service against word variations and bypass attempts |
-| **valkey-glide** | 813 | [#7901](https://github.com/valkey-io/valkey-glide/pull/7901) `Open` | `Java · Rust JNI` | Fixed unbounded native memory growth under ZGC for responses over 16 KB |
-| **t3code** | 88.3k | [#42498](https://github.com/pingdotgg/t3code/pull/42498) `Open` | `TypeScript` | Fixed Antigravity ACP subagent idle-state lifecycle tracking with unit tests |
+| **valkey-glide** | 813 | [#7901](https://github.com/valkey-io/valkey-glide/pull/7901) `Approved` | `Java · Rust JNI` | Fixed unbounded native memory growth under ZGC for responses over 16 KB |
 | **kokon** | 526 | [#63](https://github.com/GabrieleLozupone/kokon/pull/63) `Open` | `i18n · JSON` | Completed Latin American Spanish localization review of the UI |
 
 ---
