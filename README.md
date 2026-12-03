@@ -43,18 +43,20 @@ Previously led **MotosGT** for Walmart Guatemala (**4 apps, 78 endpoints on GCP*
 
 ---
 
-### `[03]` Open Source Contributions · `06 Merged · 02 Open`
+### `[03]` Open Source Contributions · `07 Merged · 03 Open`
 
-| Project | PR | Stack | Contribution |
-| --- | --- | --- | --- |
-| **synara** | [#2316](https://github.com/Emanuele-web04/synara/pull/2316) `Merged` | `TypeScript` | Added configurable cap for auto-generated thread title length across providers & UI |
-| **HaloBattery** | [#565](https://github.com/HeyOkay/HaloBattery/pull/565) `Merged` | `Python · USB HID` | Added Pulsar 8K Dongle Gen.2 model identification, protocol docs, and unit tests |
-| **BatteryHub** | [#4096](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/pull/4096) `Merged` | `C++ · Win32 HID` | Added USB HID `ReadCIDMID` (`0x10`) & Pulsar model mapping for 8K Gen.2 dongles |
-| **subtle** | [#2](https://github.com/0xpratzyy/subtle/pull/2) `Merged` | `Python · Windows` | Fixed Windows UTF-8 file I/O, shell-safe `npm` execution, and Git Bash compositing |
-| **subtle** | [#1](https://github.com/0xpratzyy/subtle/pull/1) `Merged` | `Python` | Full Spanish support for numbers, highlights, page breaks, and filler detection |
-| **pingou** | [#65](https://github.com/somospye/pingou/pull/65) `Merged` | `TypeScript` | Hardened censor service against word variations and bypass attempts |
-| **t3code** | [#42498](https://github.com/pingdotgg/t3code/pull/42498) `Open` | `TypeScript` | Fixed Antigravity ACP subagent idle-state lifecycle tracking with unit tests |
-| **kokon** | [#63](https://github.com/GabrieleLozupone/kokon/pull/63) `Open` | `i18n · JSON` | Completed Latin American Spanish localization review of the UI |
+| Project | ★ | PR | Stack | Contribution |
+| --- | --- | --- | --- | --- |
+| **synara** | 2.4k | [#2393](https://github.com/Emanuele-web04/synara/pull/2393) `Merged` | `TypeScript · React` | Sandboxed Source / Preview toggle for HTML files in the desktop file viewer |
+| **synara** | 2.4k | [#2316](https://github.com/Emanuele-web04/synara/pull/2316) `Merged` | `TypeScript` | Added configurable cap for auto-generated thread title length across providers & UI |
+| **HaloBattery** | 933 | [#565](https://github.com/HeyOkay/HaloBattery/pull/565) `Merged` | `Python · USB HID` | Added Pulsar 8K Dongle Gen.2 model identification, protocol docs, and unit tests |
+| **BatteryHub** | 6.1k | [#4096](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/pull/4096) `Merged` | `C++ · Win32 HID` | Added USB HID `ReadCIDMID` (`0x10`) & Pulsar model mapping for 8K Gen.2 dongles |
+| **subtle** | 171 | [#2](https://github.com/0xpratzyy/subtle/pull/2) `Merged` | `Python · Windows` | Fixed Windows UTF-8 file I/O, shell-safe `npm` execution, and Git Bash compositing |
+| **subtle** | 171 | [#1](https://github.com/0xpratzyy/subtle/pull/1) `Merged` | `Python` | Full Spanish support for numbers, highlights, page breaks, and filler detection |
+| **pingou** | 6 | [#65](https://github.com/somospye/pingou/pull/65) `Merged` | `TypeScript` | Hardened censor service against word variations and bypass attempts |
+| **valkey-glide** | 813 | [#7901](https://github.com/valkey-io/valkey-glide/pull/7901) `Open` | `Java · Rust JNI` | Fixed unbounded native memory growth under ZGC for responses over 16 KB |
+| **t3code** | 88.3k | [#42498](https://github.com/pingdotgg/t3code/pull/42498) `Open` | `TypeScript` | Fixed Antigravity ACP subagent idle-state lifecycle tracking with unit tests |
+| **kokon** | 526 | [#63](https://github.com/GabrieleLozupone/kokon/pull/63) `Open` | `i18n · JSON` | Completed Latin American Spanish localization review of the UI |
 
 ---
 
