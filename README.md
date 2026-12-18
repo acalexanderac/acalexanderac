@@ -43,7 +43,7 @@ Previously led **MotosGT** for Walmart Guatemala (**4 apps, 78 endpoints on GCP*
 
 ---
 
-### `[03]` Open Source Contributions · `09 Merged · 03 Open`
+### `[03]` Open Source Contributions · `09 Merged`
 
 | Project | ★ | PR | Stack | Contribution |
 | --- | --- | --- | --- | --- |
@@ -56,9 +56,6 @@ Previously led **MotosGT** for Walmart Guatemala (**4 apps, 78 endpoints on GCP*
 | **subtle** | 188 | [#1](https://github.com/0xpratzyy/subtle/pull/1) `Merged` | `Python` | Full Spanish support for numbers, highlights, page breaks, and filler detection |
 | **kokon** | 566 | [#63](https://github.com/GabrieleLozupone/kokon/pull/63) `Merged` | `i18n · JSON` | Completed Latin American Spanish localization review of the UI |
 | **pingou** | 6 | [#65](https://github.com/somospye/pingou/pull/65) `Merged` | `TypeScript` | Hardened censor service against word variations and bypass attempts |
-| **TanStack Router** | 15.5k | [#9126](https://github.com/TanStack/router/pull/9126) `Open` | `TypeScript` | Stopped blockers from reloading the page on zero or unknown history deltas |
-| **fjall** | 2.5k | [#363](https://github.com/fjall-rs/fjall/pull/363) `Open` | `Rust` | Fixed a worker-pool deadlock on memtable rotation, with a deterministic regression test |
-| **t3code** | 104.7k | [#51053](https://github.com/pingdotgg/t3code/pull/51053) `Open` | `TypeScript · React` | Agents list in the thread sidebar grows into the available panel height |
 
 ---
 
